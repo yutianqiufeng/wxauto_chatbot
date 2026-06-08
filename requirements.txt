@@ -1,0 +1,8 @@
+beautifulsoup4
+duckduckgo-search
+numpy
+ollama
+openai
+requests
+scikit-learn
+wxauto
